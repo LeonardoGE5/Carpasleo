@@ -1,0 +1,248 @@
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background-color: #202020;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    ;
+    color: aliceblue;
+}
+
+h1 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+h2 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+p {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+h5 {
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+.bg-body-tertiary {
+    background-color: #212529 !important;
+}
+.mi-navbar .navbar-brand,
+.mi-navbar .nav-link {
+    color: #939d97 !important;  /* Cambia 'black' por el color que quieras */
+}
+
+
+.columna1 {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 1rem;
+    color: #ffffff;
+}
+
+/* Flex container */
+.layout {
+    display: flex;
+    flex-direction: column;
+    /* en móviles apila */
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .contenedor {
+        font-size: 1.1rem;
+        /* un poco más grande en tablets */
+    }
+
+    .layout {
+        flex-direction: row;
+        /* dos columnas */
+        justify-content: space-between;
+    }
+
+    .columna {
+        flex: 1 1 45%;
+    }
+}
+
+@media (min-width: 1200px) {
+    .contenedor {
+        font-size: 1.2rem;
+        /* aún más grande en desktop */
+    }
+}
+
+/* From Uiverse.io by nikk7007 */
+.btn {
+    --color: #00A97F;
+    --color2: rgb(10, 25, 30);
+    padding: 0.8em 1.75em;
+    background-color: transparent;
+    border-radius: 6px;
+    border: .3px solid var(--color);
+    transition: .5s;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+    z-index: 1;
+    font-weight: 300;
+    font-size: 17px;
+    font-family: 'Roboto', 'Segoe UI', sans-serif;
+    text-transform: uppercase;
+    color: var(--color);
+}
+
+.btn::after,
+.btn::before {
+    content: '';
+    display: block;
+    height: 100%;
+    width: 100%;
+    transform: skew(90deg) translate(-50%, -50%);
+    position: absolute;
+    inset: 50%;
+    left: 25%;
+    z-index: -1;
+    transition: .5s ease-out;
+    background-color: var(--color);
+}
+
+.btn::before {
+    top: -50%;
+    left: -25%;
+    transform: skew(90deg) rotate(180deg) translate(-50%, -50%);
+}
+
+.btn:hover::before {
+    transform: skew(45deg) rotate(180deg) translate(-50%, -50%);
+}
+
+.btn:hover::after {
+    transform: skew(45deg) translate(-50%, -50%);
+}
+
+.btn:hover {
+    color: var(--color2);
+}
+
+.btn:active {
+    filter: brightness(.7);
+    transform: scale(.98);
+}
+
+
+
+.titulo {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 columnas */
+    gap: 1.5rem;
+}
+
+.tarjeta {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 1rem;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(255, 255, 2555, 60);
+    transition: transform 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-1rem);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta p {
+    padding: 1rem;
+    font-size: 1rem;
+    color: #333;
+}
+
+/* Responsive para pantallas chicas */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 columnas en tablets */
+    }
+}
+
+@media (max-width: 480px) {
+    .grid {
+        grid-template-columns: 1fr;
+        /* 1 columna en celulares */
+    }
+}
+
+
+.col {
+    text-align: center;
+    background-color: rgba(255, 1, 1, 0.6);
+    color: white;
+    font-size: 1.5rem;
+    padding: 5rem 5rem;
+    background-image: url(https://cdn.pixabay.com/photo/2020/11/11/21/20/lamb-5733685_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-blend-mode: multiply;
+}
+
+.seccion-dos-columnas {
+    padding: 2.5rem;
+    /* Cambia el valor a lo que necesites */
+}
+
+.clientes {
+    background-color: #212529;
+    text-align: center;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+}
+
+.card {
+    background-color: #212529 !important; /* fondo de la tarjeta */
+}
+
+.card-title,
+.card-text,
+.card-body p {
+    color: #ffffff !important; /* color del texto */
+}
+
+footer {
+    text-align: center;
+    padding: 2rem;
+}
